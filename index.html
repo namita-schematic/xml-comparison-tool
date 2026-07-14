@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>XML BOM Comparator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>BOM & Mass Comparison Tool</h2>
+
+        <p class="subtitle">
+            Select the type of comparison you want to perform.
+        </p>
+
+        <div class="baseline-selection">
+
+            <label>
+                <input type="radio" name="baselineType" value="single" checked>
+                For Single Baseline
+            </label>
+
+            <label>
+                <input type="radio" name="baselineType" value="multiple">
+                For Multiple Baseline
+            </label>
+
+        </div>
+
+        <!-- Single Baseline Section -->
+
+        <div id="singleBaselineSection">
+
+            <div class="file-group">
+                <label>Import BOM XML file</label>
+                <input type="file" id="singleBom" accept=".xml" />
+            </div>
+
+            <div class="file-group">
+                <label>Import PH XML file</label>
+                <input type="file" id="singlePh" accept=".xml" />
+            </div>
+
+            <button id="singleCompareBtn">
+                Generate BOM and Mass Comparison Report
+            </button>
+
+        </div>
+
+        <!-- Multiple Baseline Section -->
+
+        <div id="multipleBaselineSection" style="display:none;">
+
+            <div class="file-group">
+                <label>Import Old BOM XML</label>
+                <input type="file" id="oldBom" accept=".xml" />
+            </div>
+
+            <div class="file-group">
+                <label>Import Old PH XML</label>
+                <input type="file" id="oldPh" accept=".xml" />
+            </div>
+
+            <div class="file-group">
+                <label>Import New BOM XML</label>
+                <input type="file" id="newBom" accept=".xml" />
+            </div>
+
+            <div class="file-group">
+                <label>Import New PH XML</label>
+                <input type="file" id="newPh" accept=".xml" />
+            </div>
+
+            <button id="compareBtn">
+                Generate BOM and Mass Comparison Report
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script> -->
+    <script src="https://unpkg.com/xlsx-js-style/dist/xlsx.bundle.js"></script>
+    <script src="parser.js"></script>
+    <script src="compare.js"></script>
+    <script src="excel.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
